@@ -20,7 +20,7 @@ def is_enabled(value, default):
 SESSION = environ.get('SESSION', 'dreamxbotz_search')   # Session name for the bot
 API_ID = int(environ.get('API_ID', '32217563')) # API ID from my.telegram.org
 API_HASH = environ.get('API_HASH', '279195dff2744180f219e43e356a62a4')  # API Hash from my.telegram.org
-BOT_TOKEN = environ.get('BOT_TOKEN', "8556717356:AAEd9H-PscMJOnodqPeUDAPUIkj70wBLEvI")    # Bot token from @BotFather
+BOT_TOKEN = environ.get('BOT_TOKEN', "7576017974:AAFI-hM8zWlv_grtJqXRBOU293YF-px4AFY")    # Bot token from @BotFather
 
 # ============================
 # Bot Settings Configuration
@@ -50,7 +50,7 @@ PREMIUM_LOGS = int(environ.get('PREMIUM_LOGS', '-1003359947763'))  # Premium log
 DELETE_CHANNELS = [int(dch) if id_pattern.search(dch) else dch for dch in environ.get('DELETE_CHANNELS', '-100').split()] #(make sure bot is admin)
 support_chat_id = environ.get('SUPPORT_CHAT_ID', '-100')  # Support group id (make sure bot is admin)
 reqst_channel = environ.get('REQST_CHANNEL_ID', '-100')  # Request channel id (make sure bot is admin)
-SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'https://t.me/talkwithmejinwoo')  # Support group link (make sure bot is admin)
+SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'https://t.me/animesandfriends')  # Support group link (make sure bot is admin)
 
 # FORCE_SUB 
 auth_req_channels = environ.get("AUTH_REQ_CHANNELS", "-100")# requst to join Channel for force sub (make sure bot is admin) only for bot ADMINS  
@@ -120,9 +120,9 @@ THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "54000"))
 # ============================
 # Channel & Group Links Configuration
 # ============================
-GRP_LNK = environ.get('GRP_LNK', 'https://t.me/talkwithmejinwoo') # Group link for the bot
-OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/Jinwoo4596_bot') # Owner link for the bot
-UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/+4EwlVtuQt81hOGI1') # Update channel link for the bot
+GRP_LNK = environ.get('GRP_LNK', 'https://t.me/animesandfriends') # Group link for the bot
+OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/Chrisivenus') # Owner link for the bot
+UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/Christickers') # Update channel link for the bot
 
 # ============================
 # User Configuration
